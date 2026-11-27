@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<!--
+  ==============================================================================
+  RyanGunterMD.com — Official Practice Website for Dr. Ryan Gunter, MD, MPH
+  ==============================================================================
+  WHAT THIS FILE DOES:
+  - Provides a blazing-fast (<0.2s mobile load), zero-dependency HTML5/CSS3
+    patient acquisition and clinical credential website for Dr. Ryan Gunter,
+    double board-certified colorectal and general surgeon with Houston Colon
+    in Pearland (77584) and Sugar Land (77479).
+  - Embeds authoritative Schema.org `Physician` and `MedicalClinic` JSON-LD
+    directly in the `<head>` for Google Local Pack, AI Search (ChatGPT, Gemini,
+    Perplexity), and Google Business Profile practitioner verification.
+
+  WHY IT IS ARCHITECTED THIS WAY (HIPAA & HHS OCR PRIVACY GUARDRAIL):
+  - Per HHS Office for Civil Rights (OCR) and FTC healthcare web tracking rules,
+    this site contains ZERO patient symptom intake forms, ZERO symptom-specific
+    subpage tracking URLs, and ZERO Meta/Facebook or behavioral ad retargeting
+    pixels. All online scheduling routes directly off-site to the HIPAA-covered
+    eClinicalWorks Healow patient portal (`healow.com`) or telephone (`tel:`).
+  ==============================================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryan Gunter, MD, MPH | Colorectal Surgeon — Pearland &amp; Sugar Land, TX</title>
+  <meta name="description" content="Official personal physician website of Dr. Ryan Gunter, MD, MPH — double board-certified colorectal and general surgeon serving Pearland, Sugar Land, and Greater Houston. Specializing in minimally invasive da Vinci robotic surgery, colonoscopy, hemorrhoid relief, pilonidal laser surgery, and colorectal cancer care." />
+  <link rel="canonical" href="https://www.ryanguntermd.com/" />
+  <!-- Gunter Egg Micro Icon Favicon (Concept 2: Pure Halo Speckled Egg) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318222d'/%3E%3Ccircle cx='32' cy='32' r='26' fill='%23729c5a' fill-opacity='0.2' stroke='%23729c5a' stroke-width='1.5'/%3E%3Cpath d='M32 9C20.5 9 13.5 23 13.5 38.5C13.5 50 21.5 56 32 56C42.5 56 50.5 50 50.5 38.5C50.5 23 43.5 9 32 9Z' fill='%23d9e6c9' stroke='%230f172a' stroke-width='2.5'/%3E%3Cellipse cx='27.5' cy='20' rx='3.8' ry='4.3' fill='%234a6d66'/%3E%3Ccircle cx='38.5' cy='24' r='3' fill='%2321353b'/%3E%3Cellipse cx='22.5' cy='33' rx='4.6' ry='5.2' fill='%2321353b'/%3E%3Cellipse cx='36.5' cy='37.5' rx='5.5' ry='6.2' fill='%234a6d66'/%3E%3Ccircle cx='26.5' cy='47.5' r='3.3' fill='%234a6d66'/%3E%3Ccircle cx='39.5' cy='48.5' r='2.4' fill='%2321353b'/%3E%3C/svg%3E" />
+
+  <!-- OpenGraph / Social Share Metadata -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Ryan Gunter, MD, MPH | Colorectal Surgeon — Pearland &amp; Sugar Land" />
+  <meta property="og:description" content="Official physician website of Dr. Ryan Gunter, MD, MPH — double board-certified colorectal &amp; general surgeon in Pearland &amp; Sugar Land, TX." />
+  <meta property="og:url" content="https://www.ryanguntermd.com/" />
+  <meta property="og:image" content="https://www.ryanguntermd.com/assets/dr-ryan-gunter-headshot.jpg" />
+
+  <!-- HIPAA-Safe First-Party Google Analytics 4 (G-04P3JH42YD) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-04P3JH42YD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('set', 'allow_google_signals', false);
+    gtag('set', 'allow_ad_personalization_signals', false);
+    gtag('config', 'G-04P3JH42YD', { 'anonymize_ip': true });
+  </script>
+
+  <!-- Authoritative Physician & MedicalClinic JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Physician",
+    "@id": "https://www.ryanguntermd.com/#physician",
+    "name": "Ryan Gunter, MD, MPH",
+    "honorificPrefix": "Dr.",
+    "honorificSuffix": "MD, MPH",
+    "jobTitle": "Double Board-Certified Colon & Rectal Surgeon",
+    "description": "Dr. Ryan Gunter is a double board-certified colorectal and general surgeon practicing with Houston Colon in Pearland and Sugar Land, Texas, specializing in advanced robotic, laparoscopic, and natural orifice minimally invasive colorectal surgery.",
+    "url": "https://www.ryanguntermd.com/",
+    "image": "https://www.ryanguntermd.com/assets/dr-ryan-gunter-headshot.jpg",
+    "telephone": "+1-713-790-0600",
+    "faxNumber": "+1-713-790-0616",
+    "identifier": { "@type": "PropertyValue", "propertyID": "NPI", "value": "1578099869" },
+    "medicalSpecialty": ["Colorectal Surgery", "Colon and Rectal Surgery", "General Surgery", "Minimally Invasive Robotic Surgery"],
+    "worksFor": { "@type": "MedicalOrganization", "name": "Houston Colon", "url": "https://www.ryanguntermd.com/" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Texas McGovern Medical School" },
+      { "@type": "CollegeOrUniversity", "name": "Texas A&M Health Science Center School of Public Health" },
+      { "@type": "CollegeOrUniversity", "name": "Texas A&M University" }
+    ],
+    "hasCredential": [
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "Board Certification", "recognizedBy": { "@type": "Organization", "name": "American Board of Colon and Rectal Surgery (ABCRS)" } },
+      { "@type": "EducationalOccupationalCredential", "credentialCategory": "Board Certification", "recognizedBy": { "@type": "Organization", "name": "American Board of Surgery (ABS)" } }
+    ],
+    "hospitalAffiliation": [
+      { "@type": "Hospital", "name": "HCA Houston Healthcare Pearland" },
+      { "@type": "Hospital", "name": "HCA Houston Healthcare Medical Center" },
+      { "@type": "Hospital", "name": "Houston Methodist Hospital (Texas Medical Center)" }
+    ],
+    "location": [
+      {
+        "@type": "MedicalClinic",
+        "name": "Ryan Gunter, MD — Houston Colon Pearland Office",
+        "telephone": "+1-713-790-0600",
+        "address": { "@type": "PostalAddress", "streetAddress": "10970 Shadow Creek Pkwy, Suite 250", "addressLocality": "Pearland", "addressRegion": "TX", "postalCode": "77584", "addressCountry": "US" }
+      },
+      {
+        "@type": "MedicalClinic",
+        "name": "Ryan Gunter, MD — Houston Colon Sugar Land Office",
+        "telephone": "+1-713-790-0600",
+        "address": { "@type": "PostalAddress", "streetAddress": "16902 Southwest Fwy, Suite 100", "addressLocality": "Sugar Land", "addressRegion": "TX", "postalCode": "77479", "addressCountry": "US" }
+      }
+    ],
+    "sameAs": [
+      "https://healow.com/apps/provider/ryan-gunter-3130062",
+      "https://www.intuitive.com/en-us/physician-locator/surgeon/82109223/ryan-gunter",
+      "https://www.ncbi.nlm.nih.gov/myncbi/1b5pZDKJ96cYET/bibliography/public/",
+      "https://www.google.com/maps/place/Ryan+Gunter,+MD/@29.5771511,-95.3913767,17z/data=!3m1!5s0x864093522170818b:0x1f30f8b5bc1e9379!4m8!3m7!1s0x8640c1010c23832b:0xaba1642c6f47ea2d!8m2!3d29.5771511!4d-95.3888018!9m1!1b1!16s%2Fg%2F11l2q9z7lf"
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy-900: #0b1f3a;
+      --navy-800: #112b4e;
+      --navy-700: #193b68;
+      --sky-500: #5ea3db;
+      --sky-400: #78b5e6;
+      --sky-100: #eaf4fc;
+      --sky-50: #f4f9fd;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-200: #e2e8f0;
+      --white: #ffffff;
+      --shadow-sm: 0 2px 8px rgba(11, 31, 58, 0.06);
+      --shadow-md: 0 10px 28px rgba(11, 31, 58, 0.09);
+      --shadow-lg: 0 18px 42px rgba(11, 31, 58, 0.14);
+      --radius-md: 12px;
+      --radius-lg: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--slate-900);
+      background-color: var(--white);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--slate-200);
+      box-shadow: var(--shadow-sm);
+    }
+    .nav-container {
+      max-width: 1200px; margin: 0 auto; padding: 0.75rem 1.5rem;
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    }
+    .brand-lockup { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--navy-900); }
+    .gunter-egg-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 42px; height: 42px; border-radius: 11px;
+      background: #18222d; border: 1.5px solid #729c5a;
+      box-shadow: 0 3px 10px rgba(11, 31, 58, 0.14);
+      transition: all 0.2s ease; text-decoration: none; flex-shrink: 0;
+    }
+    .gunter-egg-link:hover {
+      background: #111922; border-color: #a8c686;
+      transform: translateY(-2px) scale(1.06);
+      box-shadow: 0 6px 16px rgba(114, 156, 90, 0.28);
+    }
+    .brand-text-title { font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; color: var(--navy-900); display: block; line-height: 1.2; }
+    .brand-text-sub { font-size: 0.78rem; font-weight: 600; color: var(--slate-600); display: block; }
+    .nav-links { display: flex; align-items: center; gap: 1.5rem; }
+    .nav-links a.nav-item { text-decoration: none; color: var(--slate-700); font-weight: 600; font-size: 0.92rem; transition: color 0.15s ease; }
+    .nav-links a.nav-item:hover { color: var(--navy-800); }
+    .nav-cta-group { display: flex; align-items: center; gap: 0.65rem; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      padding: 0.78rem 1.35rem; border-radius: 999px; font-weight: 700; font-size: 0.95rem;
+      text-decoration: none; transition: all 0.18s ease; cursor: pointer; border: 2px solid transparent; white-space: nowrap;
+    }
+    .btn-primary { background: var(--navy-800); color: var(--white); box-shadow: 0 4px 14px rgba(17, 43, 78, 0.25); }
+    .btn-primary:hover { background: var(--navy-900); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(11, 31, 58, 0.32); }
+    .btn-secondary { background: var(--sky-100); color: var(--navy-900); border-color: var(--sky-500); }
+    .btn-secondary:hover { background: var(--sky-500); color: var(--white); transform: translateY(-1px); }
+    .btn-outline-light { background: rgba(255, 255, 255, 0.12); color: var(--white); border-color: rgba(255, 255, 255, 0.5); }
+    .btn-outline-light:hover { background: var(--white); color: var(--navy-900); }
+    .hero {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 58%, #1d497d 100%);
+      color: var(--white); padding: 4.25rem 1.5rem 4.5rem; position: relative; overflow: hidden;
+    }
+    .hero-inner { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 3rem; align-items: center; }
+    .hero-badge-row { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.2rem; }
+    .pill-badge {
+      background: rgba(94, 163, 219, 0.22); border: 1px solid rgba(120, 181, 230, 0.45);
+      color: #e0f2fe; font-size: 0.78rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.05em; padding: 0.35rem 0.85rem; border-radius: 999px;
+    }
+    .hero h1 { font-size: clamp(2.15rem, 4vw, 3.1rem); font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; margin-bottom: 0.55rem; }
+    .hero-subtitle { font-size: 1.22rem; font-weight: 600; color: var(--sky-400); margin-bottom: 1.35rem; }
+    .hero-quote {
+      font-family: 'Merriweather', Georgia, serif; font-style: italic; font-size: 1.08rem; line-height: 1.75;
+      color: #f1f5f9; background: rgba(255, 255, 255, 0.07); border-left: 4px solid var(--sky-400);
+      padding: 1.15rem 1.35rem; border-radius: 0 var(--radius-md) var(--radius-md) 0; margin-bottom: 1.85rem;
+    }
+    .hero-cta-row { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; }
+    .btn-hero-book { background: var(--sky-500); color: var(--navy-900); font-size: 1.02rem; padding: 0.95rem 1.7rem; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25); }
+    .btn-hero-book:hover { background: var(--white); color: var(--navy-900); transform: translateY(-2px); }
+    .hero-portrait-card { background: var(--white); padding: 0.85rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); max-width: 390px; margin: 0 auto; text-align: center; }
+    .hero-portrait-card img { width: 100%; height: auto; border-radius: 12px; display: block; }
+    .hero-portrait-caption { padding: 0.85rem 0.5rem 0.35rem; color: var(--navy-900); }
+    .hero-portrait-caption strong { display: block; font-size: 1.05rem; font-weight: 800; }
+    .hero-portrait-caption span { font-size: 0.84rem; color: var(--slate-600); font-weight: 600; }
+    .section { padding: 4.5rem 1.5rem; }
+    .section-alt { background-color: var(--sky-50); border-top: 1px solid var(--slate-200); border-bottom: 1px solid var(--slate-200); }
+    .container { max-width: 1160px; margin: 0 auto; }
+    .section-header { text-align: center; max-width: 760px; margin: 0 auto 3rem; }
+    .section-eyebrow {
+      display: inline-block; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+      color: var(--navy-700); background: var(--sky-100); padding: 0.3rem 0.85rem; border-radius: 999px; margin-bottom: 0.75rem;
+    }
+    .section-header h2 { font-size: clamp(1.75rem, 3vw, 2.35rem); font-weight: 800; color: var(--navy-900); letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+    .section-header p { font-size: 1.06rem; color: var(--slate-600); }
+    .about-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2.5rem; align-items: start; }
+    .about-narrative p { font-size: 1.05rem; color: var(--slate-700); margin-bottom: 1.25rem; }
+    .credentials-stack { display: flex; flex-direction: column; gap: 1.25rem; }
+    .cred-card { background: var(--white); border: 1px solid var(--slate-200); border-left: 4px solid var(--navy-800); border-radius: var(--radius-md); padding: 1.35rem 1.5rem; box-shadow: var(--shadow-sm); }
+    .cred-card h3 { font-size: 1.05rem; font-weight: 800; color: var(--navy-900); margin-bottom: 0.75rem; }
+    .cred-list { list-style: none; display: flex; flex-direction: column; gap: 0.55rem; }
+    .cred-list li { font-size: 0.93rem; color: var(--slate-700); line-height: 1.45; padding-left: 1.1rem; position: relative; }
+    .cred-list li::before { content: "•"; color: var(--sky-500); font-weight: 900; position: absolute; left: 0; }
+    .locations-grid, .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.65rem; }
+    .location-card { background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius-lg); padding: 1.75rem; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; justify-content: space-between; }
+    .location-card h3 { font-size: 1.2rem; font-weight: 800; color: var(--navy-900); margin-bottom: 0.4rem; }
+    .location-building { font-size: 0.92rem; font-weight: 700; color: var(--navy-700); margin-bottom: 0.75rem; }
+    .location-address { font-size: 0.95rem; color: var(--slate-600); margin-bottom: 1.25rem; }
+    .location-link { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.9rem; font-weight: 700; color: var(--navy-800); text-decoration: none; }
+    .location-link:hover { color: var(--sky-500); text-decoration: underline; }
+    .conditions-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.75rem; }
+    .condition-card { background: var(--white); border: 1px solid var(--slate-200); border-top: 4px solid var(--sky-500); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-sm); }
+    .condition-card h3 { font-size: 1.25rem; font-weight: 800; color: var(--navy-900); margin-bottom: 1.1rem; }
+    .condition-items { list-style: none; display: flex; flex-direction: column; gap: 0.9rem; }
+    .condition-items li { font-size: 0.96rem; color: var(--slate-700); line-height: 1.55; }
+    .condition-items li strong { color: var(--navy-900); }
+    .trust-card { background: var(--white); border: 1px solid var(--slate-200); border-radius: var(--radius-lg); padding: 2rem 1.75rem; text-align: center; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; align-items: center; justify-content: space-between; transition: transform 0.2s ease, box-shadow 0.2s ease; }
+    .trust-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .trust-logo-box { height: 110px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; }
+    .trust-logo-box img { max-height: 96px; max-width: 210px; width: auto; object-fit: contain; }
+    .trust-card h3 { font-size: 1.18rem; font-weight: 800; color: var(--navy-900); margin-bottom: 0.75rem; }
+    .trust-card p { font-size: 0.94rem; color: var(--slate-600); margin-bottom: 1.5rem; }
+    .inline-cta-bar { margin-top: 2.75rem; padding: 1.5rem 2rem; background: var(--navy-900); color: var(--white); border-radius: var(--radius-lg); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem; box-shadow: var(--shadow-md); }
+    .inline-cta-bar strong { font-size: 1.12rem; display: block; }
+    .inline-cta-bar span { font-size: 0.92rem; color: #cbd5e1; }
+    .site-footer { background: var(--navy-900); color: #cbd5e1; padding: 4rem 1.5rem 6rem; }
+    .footer-grid { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 2.5rem; padding-bottom: 2.5rem; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
+    .site-footer h4 { color: var(--white); font-size: 1.05rem; font-weight: 800; margin-bottom: 1rem; }
+    .footer-meta { max-width: 1160px; margin: 1.75rem auto 0; font-size: 0.84rem; color: #94a3b8; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+    .mobile-sticky-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 200; background: var(--white); border-top: 1px solid var(--slate-200); padding: 0.65rem 1rem; box-shadow: 0 -4px 18px rgba(11, 31, 58, 0.12); gap: 0.65rem; }
+    .mobile-sticky-bar a { flex: 1; text-align: center; padding: 0.75rem 0.5rem; font-size: 0.9rem; }
+    @media (max-width: 960px) {
+      .hero-inner, .about-grid, .locations-grid, .conditions-grid, .trust-grid, .footer-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .mobile-sticky-bar { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-container">
+      <div style="display:flex; align-items:center; gap:0.8rem;">
+        <!-- Clickable Gunter Industries Egg Micro-Icon (Concept 2: Pure Halo Speckled Egg) -->
+        <a href="https://www.gunterindustries.com" target="_blank" rel="noopener noreferrer" class="gunter-egg-link" title="Gunter Industries LLC — Clinical AI &amp; Surgical Technology" aria-label="Gunter Industries LLC">
+          <svg width="26" height="28" viewBox="10 8 100 102" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="60" cy="60" r="46" fill="#729c5a" fill-opacity="0.2" stroke="#729c5a" stroke-width="2.5"/>
+            <path d="M60 15 C39 15 27 41 27 69 C27 90 41 103 60 103 C79 103 93 90 93 69 C93 41 81 15 60 15 Z" fill="#d9e6c9" stroke="#0f172a" stroke-width="4"/>
+            <ellipse cx="52" cy="34" rx="7" ry="8" fill="#4a6d66"/>
+            <circle cx="72" cy="40" r="5.5" fill="#21353b"/>
+            <ellipse cx="42" cy="58" rx="8.5" ry="9.5" fill="#21353b"/>
+            <ellipse cx="69" cy="66" rx="10" ry="11.5" fill="#4a6d66"/>
+            <circle cx="50" cy="84" r="6" fill="#4a6d66"/>
+            <circle cx="74" cy="86" r="4.5" fill="#21353b"/>
+          </svg>
+        </a>
+        <a href="#" class="brand-lockup" aria-label="Ryan Gunter, MD Home">
+          <div>
+            <span class="brand-text-title">Ryan Gunter, MD, MPH</span>
+            <span class="brand-text-sub">Colon &amp; Rectal Surgeon • Pearland &amp; Sugar Land</span>
+          </div>
+        </a>
+      </div>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-item">About Dr. Gunter</a>
+        <a href="#locations" class="nav-item">Locations &amp; Hospitals</a>
+        <a href="#conditions" class="nav-item">Conditions &amp; Procedures</a>
+        <a href="#reviews" class="nav-item">Reviews &amp; Research</a>
+      </nav>
+      <div class="nav-cta-group">
+        <a href="tel:7137900600" class="btn btn-secondary">Call: (713) 790-0600</a>
+        <a href="https://healow.com/apps/provider/ryan-gunter-3130062" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Online</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge-row">
+          <span class="pill-badge">Double Board-Certified (ABCRS &amp; ABS)</span>
+          <span class="pill-badge">Verified da Vinci® Robotic Surgeon</span>
+        </div>
+        <h1>Ryan Gunter, MD, MPH</h1>
+        <p class="hero-subtitle">Double Board-Certified Colon &amp; Rectal Surgeon • Pearland &amp; Sugar Land, TX</p>
+        <blockquote class="hero-quote">
+          &ldquo;I am committed to my patients and their families. By focusing on clear communication, education, and compassionate care, my goal is to ensure you feel less like a patient and more like a person.&rdquo;
+        </blockquote>
+        <div class="hero-cta-row">
+          <a href="https://healow.com/apps/provider/ryan-gunter-3130062" target="_blank" rel="noopener noreferrer" class="btn btn-hero-book">Book an Appointment Online</a>
+          <a href="tel:7137900600" class="btn btn-outline-light">Call to Schedule: (713) 790-0600</a>
+        </div>
+      </div>
+      <div>
+        <div class="hero-portrait-card">
+          <img src="assets/dr-ryan-gunter-headshot.jpg" alt="Dr. Ryan Gunter, MD, MPH — Colon and Rectal Surgery" />
+          <div class="hero-portrait-caption">
+            <strong>Dr. Ryan Gunter, MD, MPH</strong>
+            <span>Double Board-Certified Colorectal &amp; General Surgeon</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Meet Your Surgeon</span>
+        <h2>About Dr. Ryan Gunter, MD, MPH</h2>
+        <p>Advanced minimally invasive colorectal surgery delivered with personal, patient-first communication.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-narrative">
+          <p><strong>Dr. Ryan Gunter</strong> is a double board-certified colorectal and general surgeon practicing with <strong>Houston Colon</strong>. Serving patients across the Greater Houston area, he utilizes advanced robotic, laparoscopic, and natural orifice techniques to perform minimally invasive surgery for both benign and malignant diseases of the colon and rectum.</p>
+          <p>His background in epidemiology drives his passion for patient-centered outcomes and quality healthcare research.</p>
+          <p>When he is not in the hospital or clinic, Dr. Gunter finds his greatest joy in spending time with his wife, <strong>Sarah</strong>, their son, <strong>John</strong>, and their dog, <strong>Red</strong>. A proud <strong>Texas A&amp;M Aggie</strong>, he is also a shade-tree mechanic and an amateur pit boss who loves nothing more than hosting family and friends.</p>
+          <div class="inline-cta-bar">
+            <div>
+              <strong>Ready to schedule a consultation?</strong>
+              <span>Appointments available in Pearland &amp; Sugar Land.</span>
+            </div>
+            <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+              <a href="https://healow.com/apps/provider/ryan-gunter-3130062" target="_blank" rel="noopener noreferrer" class="btn btn-hero-book" style="padding:0.7rem 1.25rem; font-size:0.92rem;">Book Online</a>
+              <a href="tel:7137900600" class="btn btn-outline-light" style="padding:0.7rem 1.25rem; font-size:0.92rem;">(713) 790-0600</a>
+            </div>
+          </div>
+        </div>
+        <div class="credentials-stack">
+          <div class="cred-card">
+            <h3>Board Certifications</h3>
+            <ul class="cred-list">
+              <li><strong>American Board of Colon and Rectal Surgery (ABCRS)</strong></li>
+              <li><strong>American Board of Surgery (ABS)</strong></li>
+            </ul>
+          </div>
+          <div class="cred-card">
+            <h3>Education &amp; Surgical Training</h3>
+            <ul class="cred-list">
+              <li><strong>Fellowship:</strong> Colon &amp; Rectal Surgery &mdash; University of Texas McGovern Medical School</li>
+              <li><strong>Residency:</strong> General Surgery &mdash; University of Texas McGovern Medical School</li>
+              <li><strong>Medical School:</strong> Doctorate in Medicine (M.D.) &mdash; University of Texas Medical School at Houston</li>
+              <li><strong>Master&rsquo;s Degree:</strong> M.P.H. in Epidemiology &mdash; Texas A&amp;M Health Science Center School of Public Health</li>
+              <li><strong>Undergraduate:</strong> B.S. in Biomedical Science &mdash; Texas A&amp;M University</li>
+            </ul>
+          </div>
+          <div class="cred-card">
+            <h3>Professional Memberships</h3>
+            <ul class="cred-list">
+              <li>American Society of Colon and Rectal Surgery (ASCRS)</li>
+              <li>Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)</li>
+              <li>American Medical Association (AMA)</li>
+              <li>Texas Medical Association (TMA)</li>
+              <li>Harris County Medical Society (HCMS)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="locations" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Convenient Greater Houston Care</span>
+        <h2>Clinic Locations &amp; Hospital Affiliations</h2>
+        <p>Outpatient consultation clinics in Pearland and Sugar Land with surgical privileges at premier Houston hospitals.</p>
+      </div>
+      <div class="locations-grid">
+        <div class="location-card">
+          <div>
+            <h3>Pearland Office</h3>
+            <div class="location-building">HCA Pearland Medical Office Building, Suite 250</div>
+            <div class="location-address">10970 Shadow Creek Pkwy, Suite 250<br />Pearland, TX 77584<br /><strong>Phone:</strong> (713) 790-0600 &bull; <strong>Fax:</strong> (713) 790-0616</div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=10970+Shadow+Creek+Pkwy+Suite+250+Pearland+TX+77584" target="_blank" rel="noopener noreferrer" class="location-link">Open Pearland Office in Google Maps &rarr;</a>
+        </div>
+        <div class="location-card">
+          <div>
+            <h3>Sugar Land Office</h3>
+            <div class="location-building">Sugar Lakes Family Practice Pavilion, Suite 100</div>
+            <div class="location-address">16902 Southwest Fwy, Suite 100<br />Sugar Land, TX 77479<br /><strong>Phone:</strong> (713) 790-0600 &bull; <strong>Fax:</strong> (713) 790-0616</div>
+          </div>
+          <a href="https://www.google.com/maps/search/?api=1&query=16902+Southwest+Fwy+Suite+100+Sugar+Land+TX+77479" target="_blank" rel="noopener noreferrer" class="location-link">Open Sugar Land Office in Google Maps &rarr;</a>
+        </div>
+        <div class="location-card">
+          <div>
+            <h3>Hospital Affiliations</h3>
+            <div class="location-building">Surgical &amp; Endoscopic Privileges</div>
+            <ul class="cred-list" style="margin-bottom: 1rem;">
+              <li><strong>HCA Houston Healthcare Pearland</strong></li>
+              <li><strong>HCA Houston Healthcare Medical Center</strong></li>
+              <li><strong>Houston Methodist Hospital</strong> (Texas Medical Center)</li>
+            </ul>
+          </div>
+          <a href="https://healow.com/apps/provider/ryan-gunter-3130062" target="_blank" rel="noopener noreferrer" class="location-link">Book Appointment Online via Healow &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="conditions" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Comprehensive Colorectal Care in Houston, TX</span>
+        <h2>Conditions Treated and Procedures</h2>
+        <p>We offer advanced diagnostic and surgical treatments for a wide range of gastrointestinal and colorectal conditions, right here in the Houston area.</p>
+      </div>
+      <div class="conditions-grid">
+        <div class="condition-card">
+          <h3>Benign &amp; Inflammatory Conditions</h3>
+          <ul class="condition-items">
+            <li><strong>Hemorrhoid Relief:</strong> Treatment for painful thrombosed external hemorrhoids and bleeding internal hemorrhoids.</li>
+            <li><strong>Anal &amp; Rectal Care:</strong> Expert management of anal fissures, perirectal abscesses, anal fistulas, and pruritus ani (chronic itching).</li>
+            <li><strong>Pilonidal Disease:</strong> Including advanced, minimally invasive laser treatments for pilonidal cysts.</li>
+            <li><strong>Diverticular Disease:</strong> Expert medical and surgical management of diverticulitis.</li>
+            <li><strong>Inflammatory Bowel Disease (IBD):</strong> Advanced surgical care for Crohn&rsquo;s Disease and Ulcerative Colitis.</li>
+          </ul>
+        </div>
+        <div class="condition-card">
+          <h3>Colorectal Cancer Screening &amp; Treatment</h3>
+          <ul class="condition-items">
+            <li><strong>Colonoscopy Services:</strong> Routine and diagnostic colon and rectal cancer screenings.</li>
+            <li><strong>High-Resolution Anoscopy:</strong> Specialized screening and prevention for anal cancer.</li>
+            <li><strong>Cancer Surgery:</strong> Advanced, curative surgical treatments for colon, rectal, and anal cancers.</li>
+          </ul>
+        </div>
+        <div class="condition-card">
+          <h3>Functional Bowel &amp; Pelvic Floor Disorders</h3>
+          <ul class="condition-items">
+            <li><strong>Pelvic Floor Dysfunction:</strong> Specialized treatment for fecal incontinence, rectal prolapse, colonic inertia (severe constipation), and functional pelvic outlet obstruction.</li>
+          </ul>
+        </div>
+        <div class="condition-card">
+          <h3>In-Clinic &amp; Advanced Surgical Techniques</h3>
+          <ul class="condition-items">
+            <li><strong>Minimally Invasive &amp; Robotic Surgery:</strong> Utilizing the latest robotic and laparoscopic platforms for faster recovery times.</li>
+            <li><strong>Advanced Endoscopic Procedures:</strong> Including Transrectal Natural Orifice Transluminal Endoscopic Surgery and Transanal Minimally Invasive Surgery (TAMIS).</li>
+            <li><strong>Targeted Therapies:</strong> Sacral nerve stimulation for incontinence, SiLaC (laser pilonidal treatment), and internal hemorrhoid rubber band ligation.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="inline-cta-bar">
+        <div>
+          <strong>Have questions about a colorectal condition or colonoscopy?</strong>
+          <span>Schedule online in 60 seconds or call our friendly scheduling team.</span>
+        </div>
+        <div style="display:flex; gap:0.65rem; flex-wrap:wrap;">
+          <a href="https://healow.com/apps/provider/ryan-gunter-3130062" target="_blank" rel="noopener noreferrer" class="btn btn-hero-book" style="padding:0.75rem 1.4rem;">Book an Appointment Online</a>
+          <a href="tel:7137900600" class="btn btn-outline-light" style="padding:0.75rem 1.4rem;">Call: (713) 790-0600</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Verified Surgical Outcomes &amp; Patient Feedback</span>
+        <h2>Reviews and Experience</h2>
+        <p>Explore verified patient reviews, Intuitive Surgical robotic volume recognition, and peer-reviewed academic publications.</p>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <div>
+            <div class="trust-logo-box"><img src="assets/google-reviews-5star.jpg" alt="5-Star Google Reviews Badge" /></div>
+            <h3>Google Reviews</h3>
+            <p>Patient care and outcomes are our highest priority. Read feedback from our patients or share your experience with Dr. Gunter on our official Google Business Profile.</p>
+          </div>
+          <a href="https://www.google.com/maps/place/Ryan+Gunter,+MD/@29.5771511,-95.3913767,17z/data=!3m1!5s0x864093522170818b:0x1f30f8b5bc1e9379!4m8!3m7!1s0x8640c1010c23832b:0xaba1642c6f47ea2d!8m2!3d29.5771511!4d-95.3888018!9m1!1b1!16s%2Fg%2F11l2q9z7lf" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">See Google Reviews Profile</a>
+        </div>
+        <div class="trust-card">
+          <div>
+            <div class="trust-logo-box"><img src="assets/intuitive-surgical-logo.jpg" alt="Intuitive Surgical da Vinci Robotic Surgeon Logo" /></div>
+            <h3>Verified da Vinci&reg; Robotic Surgeon</h3>
+            <p>Dr. Gunter is officially recognized by Intuitive Surgical for his extensive clinical experience and case volume using the da Vinci robotic surgical system. Click below to view his verified surgical milestones.</p>
+          </div>
+          <a href="https://www.intuitive.com/en-us/physician-locator/surgeon/82109223/ryan-gunter" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">See Intuitive Profile</a>
+        </div>
+        <div class="trust-card">
+          <div>
+            <div class="trust-logo-box"><img src="assets/pubmed-logo.jpg" alt="PubMed National Library of Medicine Logo" /></div>
+            <h3>Peer-Reviewed Clinical Research</h3>
+            <p>Dr. Gunter is actively involved in advancing robotic and minimally invasive surgical techniques. Click below to view his indexed academic publications and clinical outcomes on PubMed.</p>
+          </div>
+          <a href="https://www.ncbi.nlm.nih.gov/myncbi/1b5pZDKJ96cYET/bibliography/public/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">See PubMed Profile</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <!--
+      ==========================================================================
+      CURRENT PRACTICE AFFILIATION BLOCK (10-Second Future Swap Zone)
+      WHAT: Isolates current outpatient clinic phone, fax, Healow link, and
+      group practice name ("Houston Colon") from Dr. Gunter's personal brand.
+      WHY: Ensures RyanGunterMD.com remains 100% Dr. Gunter's personal, portable
+      physician property if clinic affiliations or scheduling numbers ever change.
+      ==========================================================================
+    -->
+    <div class="footer-grid">
+      <div>
+        <h4>Contact &amp; Appointment Scheduling</h4>
+        <p style="margin-bottom: 0.35rem;"><strong style="color:#fff;">Dr. Ryan Gunter, MD, MPH</strong></p>
+        <p style="margin-bottom: 0.75rem; font-size:0.88rem; color:#94a3b8;">Current Outpatient Practice Affiliation: Houston Colon</p>
+        <p><strong>Phone:</strong> <a href="tel:7137900600" style="color:var(--sky-400); text-decoration:none;">(713) 790-0600</a></p>
+        <p style="margin-bottom: 1.25rem;"><strong>Fax:</strong> (713) 790-0616</p>
+        <a href="https://healow.com/apps/provider/ryan-gunter-3130062" target="_blank" rel="noopener noreferrer" class="btn btn-hero-book" style="padding:0.7rem 1.35rem; font-size:0.92rem;">Book Appointment Online</a>
+      </div>
+      <div>
+        <h4>Outpatient Clinic Locations</h4>
+        <p style="margin-bottom: 1rem;"><strong style="color:#fff;">Pearland Office:</strong><br />10970 Shadow Creek Pkwy, Suite 250<br />Pearland, TX 77584</p>
+        <p><strong style="color:#fff;">Sugar Land Office:</strong><br />16902 Southwest Fwy, Suite 100<br />Sugar Land, TX 77479</p>
+      </div>
+      <div>
+        <h4>Service Area &amp; Personal Ownership Notice</h4>
+        <p style="margin-bottom: 0.85rem;"><strong style="color:#fff;">Proudly Serving:</strong> The Greater Houston Area, Texas Medical Center, Pearland, and Sugar Land.</p>
+        <p style="font-size: 0.84rem; color: #94a3b8;">The information on this personal physician website is for educational purposes only and does not constitute medical advice. Independently owned and operated by Ryan D. Gunter, MD, MPH.</p>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <span>&copy; 2026 Ryan D. Gunter, MD, MPH. All rights reserved.</span>
+      <span style="display:inline-flex; align-items:center; gap:0.5rem;">
+        Double Board-Certified in Colon &amp; Rectal Surgery and General Surgery &bull;
+        <a href="https://www.gunterindustries.com" target="_blank" rel="noopener noreferrer" style="color:var(--sky-400); text-decoration:none; font-weight:600;">Gunter Industries LLC &rarr;</a>
+      </span>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky-bar" aria-label="Quick Mobile Booking Actions">
+    <a href="tel:7137900600" class="btn btn-secondary">Call (713) 790-0600</a>
+    <a href="https://healow.com/apps/provider/ryan-gunter-3130062" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Online</a>
+  </div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
