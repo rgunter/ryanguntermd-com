@@ -1,17 +1,16 @@
-# Active Context — RyanGunterMD.com (`c:\code\ryanguntermd-com` — November 27, 2026)
+# Active Context — RyanGunterMD.com (`c:\code\ryanguntermd-com` — November 28, 2026)
 
 ## 1. Current Focus
-We deployed `c:\code\ryanguntermd-com\index.html` live to GitHub Pages (`rgunter/ryanguntermd-com`) with embedded Pearland & Sugar Land Google Maps, `sitemap.xml`, `robots.txt`, and Squarespace DNS cutover (`www.ryanguntermd.com` -> `rgunter.github.io`, `@` -> `185.199.108.153`–`111.153`), unpublished the old Google Site, and pointed the clickable **Concept 2 Pure Halo Gunter Egg** and footer link to `https://www.gunterindustriesllc.com`.
+We completed the live cutover of `www.ryanguntermd.com` from Google Sites to GitHub Pages (`rgunter/ryanguntermd-com`), embedded the interactive Pearland & Sugar Land Google Maps iframes, added `sitemap.xml` and `robots.txt`, pointed the clickable **Concept 2 Pure Halo Gunter Egg** and footer link to `https://www.gunterindustriesllc.com`, and transferred Owner/Admin access across Squarespace Domains, GA4 (`G-04P3JH42YD`), and Google Search Console to `gunter.ryan@gmail.com`.
 
 ## 2. Just Completed
-- **Live Cutover to GitHub Pages & Embedded Google Maps (`c:\code\ryanguntermd-com\index.html`, `sitemap.xml`, `robots.txt`):** Embedded interactive Pearland and Sugar Land Google Maps iframes, added `sitemap.xml` and `robots.txt`, updated the clickable Gunter Egg icon and footer link to `https://www.gunterindustriesllc.com`, and pushed the full repository (including `PRD.md` and `memory-bank/`) to `rgunter/ryanguntermd-com`.
-- **Personal Brand Decoupling (`c:\code\ryanguntermd-com\index.html`):** Removed the `HC` header logo and redundant `RG` monogram box, isolated `"Current Outpatient Practice Affiliation: Houston Colon"` in the footer, and preserved 100% HIPAA/OCR-safe GA4 (`G-04P3JH42YD`) and `Physician` JSON-LD Schema (NPI `1578099869`).
+- **Live Cutover to GitHub Pages & Embedded Google Maps (`c:\code\ryanguntermd-com\index.html`, `sitemap.xml`, `robots.txt`):** Embedded interactive Pearland and Sugar Land Google Maps iframes, removed unused `houston-colon-logo.jpg`, updated Gunter Egg links to `https://www.gunterindustriesllc.com`, pushed `rgunter/ryanguntermd-com` (with `PRD.md` and `memory-bank/` backed up), updated Squarespace DNS, and unpublished the old Google Site.
+- **Consolidated Ownership to `gunter.ryan@gmail.com`:** Added `gunter.ryan@gmail.com` as Owner/Admin on Squarespace Domains, GA4 (`G-04P3JH42YD`), and Google Search Console (`sitemap.xml` submitted).
 
 ## 3. Active Issues / Blockers
-- **Pending GitHub Pages 4-Hour DNS Cache Expiration for HTTPS Enforcement:** Once GitHub's cached lookup from the old 4-hour TTL expires and TLS certificate provisioning completes (`3 of 3`), check **"Enforce HTTPS"** on `rgunter/ryanguntermd-com`.
+- **Enforce HTTPS Checkbox:** Once GitHub's cached 4-hour TTL lookup expires and certificate provisioning finishes (`3 of 3`), check **"Enforce HTTPS"** on `https://github.com/rgunter/ryanguntermd-com/settings/pages`.
 
 ## 4. Immediate Next Steps
-1. **Enable "Enforce HTTPS" & Add `gunter.ryan@gmail.com` as Owner:**
-   - Enable **"Enforce HTTPS"** on `https://github.com/rgunter/ryanguntermd-com/settings/pages` once certificate provisioning completes, and add `gunter.ryan@gmail.com` as Owner/Admin on Squarespace Domains, GA4 (`G-04P3JH42YD`), and Google Search Console.
+1. **Verify "Enforce HTTPS" on `rgunter/ryanguntermd-com` (`c:\code\ryanguntermd-com\CNAME`).**
 2. **Future ReferralNet™ Insurance Widget Integration (`c:\code\Insurance Plan Database\` ➔ `c:\code\ryanguntermd-com\index.html`).**
 
