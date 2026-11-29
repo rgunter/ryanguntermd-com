@@ -23,6 +23,13 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <script>
+    // Instant HTTPS Enforcement Guard: Upgrades http://ryanguntermd.com and http://www.ryanguntermd.com
+    // to https://ryanguntermd.com where the active Let's Encrypt TLS certificate is deployed.
+    if (window.location.protocol === 'http:' && (window.location.hostname === 'ryanguntermd.com' || window.location.hostname === 'www.ryanguntermd.com')) {
+      window.location.replace('https://ryanguntermd.com' + window.location.pathname + window.location.search + window.location.hash);
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ryan Gunter, MD, MPH | Colorectal Surgeon — Pearland &amp; Sugar Land, TX</title>
   <meta name="description" content="Official personal physician website of Dr. Ryan Gunter, MD, MPH — double board-certified colorectal and general surgeon serving Pearland, Sugar Land, and Greater Houston. Specializing in minimally invasive da Vinci robotic surgery, colonoscopy, hemorrhoid relief, pilonidal laser surgery, and colorectal cancer care." />
